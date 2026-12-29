@@ -203,6 +203,7 @@ Visualization is an important element of identifying, sharing and evolving the s
 
 * [Grafana](http://grafana.org/)
 * [Kibana](https://www.elastic.co/products/kibana)
+* [KubeStellar Console](https://console.kubestellar.io) - Open source AI-powered multi-cluster Kubernetes dashboard with compliance dashboards integrating Falco, OPA/Gatekeeper, and Kyverno. Real-time security observability across hybrid environments. CNCF Sandbox project.
 
 ## `Automation`
 Automation platforms have an advantage of providing for scripted remediation when security defects are surfaced.
