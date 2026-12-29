@@ -236,6 +236,7 @@ Testing is an essential element of a DevSecOps program because it helps to prepa
 * [Cohesion](https://secapps.com/cohesion)
 * [David](https://david-dm.org/)
 * [Deepfence ThreatMapper](https://github.com/deepfence/ThreatMapper)
+* [Dependency Radar](https://github.com/phil-on1407/dependency-radar)
 * [es-python](https://eyalsec.com/)
 * [Gauntlt](http://gauntlt.org/)
 * [Hakiri](https://hakiri.io)
