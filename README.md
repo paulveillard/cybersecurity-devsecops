@@ -260,6 +260,7 @@ Testing is an essential element of a DevSecOps program because it helps to prepa
 * [Snyk](https://snyk.io)
 * [Vulert](vulert.com)
 * [SourceClear](https://www.sourceclear.com)
+* [osec.one](https://b59.link/wl-devsecops-osec)
 
 **[`^        back to top        ^`](#)**
 
