@@ -263,6 +263,7 @@ Testing is an essential element of a DevSecOps program because it helps to prepa
 * [Vulert](vulert.com)
 * [SourceClear](https://www.sourceclear.com)
 * [osec.one](https://b59.link/wl-devsecops-osec)
+* [cra-vault-action](https://github.com/Liebreich-Software/cra-vault-action) - Open-source (MIT), zero-egress GitHub Action checking EU Cyber Resilience Act Annex VII 10-year retention gaps and offline CISA KEV/EUVD exposure with SARIF 2.1.0 & Ed25519 output.
 
 **[`^        back to top        ^`](#)**
 
