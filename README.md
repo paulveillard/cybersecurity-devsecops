@@ -260,6 +260,7 @@ Testing is an essential element of a DevSecOps program because it helps to prepa
 * [RIPS](http://rips-scanner.sourceforge.net/)
 * [ShiftLeft Scan](https://slscan.io)
 * [Snyk](https://snyk.io)
+* [Molosk](https://molosk.com) - Dependency reputation score (0-100), 3D dependency map, local scanner with 84 rules, and GitHub PR checks for software supply-chain security.
 * [Vulert](vulert.com)
 * [SourceClear](https://www.sourceclear.com)
 * [osec.one](https://b59.link/wl-devsecops-osec)
