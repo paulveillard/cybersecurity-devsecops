@@ -265,6 +265,7 @@ Testing is an essential element of a DevSecOps program because it helps to prepa
 * [osec.one](https://b59.link/wl-devsecops-osec)
 * [cra-vault-action](https://github.com/Liebreich-Software/cra-vault-action) - Open-source (MIT), zero-egress GitHub Action checking EU Cyber Resilience Act Annex VII 10-year retention gaps and offline CISA KEV/EUVD exposure with SARIF 2.1.0 & Ed25519 output.
 * [compose-check](https://github.com/motsell/compose-check) - Open-source (MIT), zero-dependency Node.js (>=22) ESM CLI and GitHub Action running an offline migration-readiness checklist on normalized Docker Compose JSON (review cues for persistent volumes, host paths, images, dependencies, and external resources; exits 1 only on important cues, not a vulnerability scanner).
+* [lockguard-ci](https://github.com/vovanmix-oss/lockguard-ci) - Open-source (MIT), zero-dependency CLI and GitHub Action auditing npm, pnpm, and Bun lockfiles for newly published package cool-offs, lifecycle install scripts, non-registry tarballs, and missing SHA-512 integrity hashes with SARIF 2.1.0 output.
 
 **[`^        back to top        ^`](#)**
 
